@@ -1,0 +1,17 @@
+{
+  "0": "Bot",
+  "1": "Brute_Force_FTP",
+  "2": "Brute_Force_SSH",
+  "3": "Brute_Force_Web",
+  "4": "Brute_Force_XSS",
+  "5": "DDoS_HOIC",
+  "6": "DDoS_LOIC_HTTP",
+  "7": "DoS_Golden_Eye",
+  "8": "DoS_HULK",
+  "9": "DoS_SYN_Flood",
+  "10": "DoS_SlowHTTP",
+  "11": "DoS_Slowloris",
+  "12": "Infiltration",
+  "13": "PortScan",
+  "14": "SQL_Injection"
+}

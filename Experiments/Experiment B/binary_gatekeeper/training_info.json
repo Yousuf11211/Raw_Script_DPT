@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "max_depth": 6,
+    "eta": 0.08,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "seed": 42,
+    "nthread": 4,
+    "verbosity": 1
+  },
+  "rounds": 150,
+  "classes": [
+    "Benign",
+    "Attack"
+  ],
+  "class_counts": {
+    "Attack": 42264,
+    "Benign": 357736
+  },
+  "weight_rule": "min(sqrt(max class count / class count),10), mean normalized; applied separately per objective",
+  "fit_seconds": 6.878177099999448,
+  "model_sha256": "c1f3775e740202cff3662a7205eee217543d277583d52a410c6084bbe3b3b1b3",
+  "no_early_stopping": true,
+  "no_final_test_during_fit": true
+}

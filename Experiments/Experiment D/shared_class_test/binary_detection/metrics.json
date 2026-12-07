@@ -1,0 +1,33 @@
+{
+  "n": 228,
+  "correct": 125,
+  "errors": 103,
+  "accuracy": 0.5482456140350878,
+  "macro_f1_observed_classes": 0.5471916395117906,
+  "macro_f1_observed_or_predicted_classes": 0.5471916395117906,
+  "weighted_f1": 0.5460418491227393,
+  "balanced_accuracy_observed_classes": 0.5523148148148148,
+  "actual_class_counts": {
+    "Attack": 108,
+    "Benign": 120
+  },
+  "predicted_class_counts": {
+    "Attack": 131,
+    "Benign": 97
+  },
+  "matrix_labels": [
+    "Benign",
+    "Attack"
+  ],
+  "trained_or_declared_labels": [
+    "Benign",
+    "Attack"
+  ],
+  "unsupported_actual_classes": [],
+  "TN": 57,
+  "FP": 63,
+  "FN": 40,
+  "TP": 68,
+  "false_positive_rate": 0.525,
+  "attack_recall": 0.6296296296296297
+}

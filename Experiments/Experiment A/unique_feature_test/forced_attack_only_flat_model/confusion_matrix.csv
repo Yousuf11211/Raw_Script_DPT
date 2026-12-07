@@ -1,0 +1,16 @@
+Actual,Bot,Brute_Force_FTP,Brute_Force_SSH,Brute_Force_Web,Brute_Force_XSS,DDoS_HOIC,DDoS_LOIC_HTTP,DoS_Golden_Eye,DoS_HULK,DoS_SYN_Flood,DoS_SlowHTTP,DoS_Slowloris,Infiltration,PortScan,SQL_Injection
+Bot,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Brute_Force_FTP,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Brute_Force_SSH,0,0,3,0,0,0,0,0,5,0,0,0,0,0,0
+Brute_Force_Web,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Brute_Force_XSS,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DDoS_HOIC,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DDoS_LOIC_HTTP,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DoS_Golden_Eye,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DoS_HULK,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DoS_SYN_Flood,2748,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DoS_SlowHTTP,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+DoS_Slowloris,1,0,0,0,0,1,0,20,20,0,0,18,0,0,0
+Infiltration,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+PortScan,65087,0,0,0,0,0,0,0,0,0,19,0,0,0,431
+SQL_Injection,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0

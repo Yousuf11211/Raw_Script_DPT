@@ -1,0 +1,13 @@
+subset,comparison,contrast,accuracy_difference_pp,macro_f1_difference_pp
+full_test,C minus A,lab addition / single-stage,99.71497127899369,81.60074062348093
+full_test,D minus B,lab addition / two-stage,99.67425289027848,69.86537766290394
+full_test,B minus A,two-stage / historical,-0.0014542281683996208,-3.6363646479389367
+full_test,D minus C,two-stage / combined,-0.04217261688359564,-15.37172760851593
+shared_class_test,C minus A,lab addition / single-stage,14.473684210526317,46.40175887782676
+shared_class_test,D minus B,lab addition / two-stage,1.7543859649122862,26.9042764853863
+shared_class_test,B minus A,two-stage / historical,-0.43859649122807154,-6.126855356707287
+shared_class_test,D minus C,two-stage / combined,-13.157894736842103,-25.624337749147745
+unique_feature_test,C minus A,lab addition / single-stage,99.89184132830542,92.11036096620329
+unique_feature_test,D minus B,lab addition / two-stage,99.88891812096232,92.00953777321614
+unique_feature_test,B minus A,two-stage / historical,-0.0014616036715484233,-4.444444998832846
+unique_feature_test,D minus C,two-stage / combined,-0.004384811014646051,-4.5452681918199955

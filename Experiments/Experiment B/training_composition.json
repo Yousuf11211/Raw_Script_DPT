@@ -1,0 +1,52 @@
+{
+  "rows": 400000,
+  "class_counts": {
+    "Benign": 357736,
+    "Bot": 2751,
+    "Brute_Force_FTP": 30,
+    "Brute_Force_SSH": 2043,
+    "Brute_Force_Web": 6,
+    "Brute_Force_XSS": 3,
+    "DDoS_HOIC": 14179,
+    "DDoS_LOIC_HTTP": 3138,
+    "DoS_Golden_Eye": 291,
+    "DoS_HULK": 19721,
+    "DoS_SlowHTTP": 19,
+    "DoS_Slowloris": 81,
+    "Infiltration": 1,
+    "SQL_Injection": 1
+  },
+  "per_source_class_counts": {
+    "historical": {
+      "Benign": 357736,
+      "Bot": 2751,
+      "Brute_Force_FTP": 30,
+      "Brute_Force_SSH": 2043,
+      "Brute_Force_Web": 6,
+      "Brute_Force_XSS": 3,
+      "DDoS_HOIC": 14179,
+      "DDoS_LOIC_HTTP": 3138,
+      "DoS_Golden_Eye": 291,
+      "DoS_HULK": 19721,
+      "DoS_SlowHTTP": 19,
+      "DoS_Slowloris": 81,
+      "Infiltration": 1,
+      "SQL_Injection": 1
+    }
+  },
+  "trained_attack_classes": [
+    "Bot",
+    "Brute_Force_FTP",
+    "Brute_Force_SSH",
+    "Brute_Force_Web",
+    "Brute_Force_XSS",
+    "DDoS_HOIC",
+    "DDoS_LOIC_HTTP",
+    "DoS_Golden_Eye",
+    "DoS_HULK",
+    "DoS_SlowHTTP",
+    "DoS_Slowloris",
+    "Infiltration",
+    "SQL_Injection"
+  ]
+}

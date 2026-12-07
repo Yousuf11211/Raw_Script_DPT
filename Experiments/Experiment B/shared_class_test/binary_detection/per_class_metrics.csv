@@ -1,0 +1,3 @@
+class,precision,recall,f1,support,correct,predicted_count
+Benign,0.5263157894736842,1.0,0.6896551724137931,120,120,228
+Attack,0.0,0.0,0.0,108,0,0

@@ -1,0 +1,21 @@
+                 precision    recall  f1-score   support
+
+            Bot   0.000000  0.000000  0.000000         0
+Brute_Force_FTP   0.000000  0.000000  0.000000         0
+Brute_Force_SSH   1.000000  1.000000  1.000000        10
+Brute_Force_Web   0.000000  0.000000  0.000000         0
+Brute_Force_XSS   0.000000  0.000000  0.000000         0
+      DDoS_HOIC   0.000000  0.000000  0.000000         0
+ DDoS_LOIC_HTTP   0.000000  0.000000  0.000000         0
+ DoS_Golden_Eye   0.000000  0.000000  0.000000         0
+       DoS_HULK   0.000000  0.000000  0.000000         0
+  DoS_SYN_Flood   0.000000  0.000000  0.000000         0
+   DoS_SlowHTTP   0.000000  0.000000  0.000000         0
+  DoS_Slowloris   1.000000  0.867347  0.928962        98
+   Infiltration   0.000000  0.000000  0.000000         0
+       PortScan   0.000000  0.000000  0.000000         0
+  SQL_Injection   0.000000  0.000000  0.000000         0
+
+       accuracy                       0.879630       108
+      macro avg   0.133333  0.124490  0.128597       108
+   weighted avg   1.000000  0.879630  0.935539       108

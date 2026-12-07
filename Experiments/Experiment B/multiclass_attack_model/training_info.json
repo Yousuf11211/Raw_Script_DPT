@@ -1,0 +1,51 @@
+{
+  "parameters": {
+    "objective": "multi:softprob",
+    "eval_metric": "mlogloss",
+    "max_depth": 6,
+    "eta": 0.08,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist",
+    "seed": 42,
+    "nthread": 4,
+    "verbosity": 1,
+    "num_class": 13
+  },
+  "rounds": 200,
+  "classes": [
+    "Bot",
+    "Brute_Force_FTP",
+    "Brute_Force_SSH",
+    "Brute_Force_Web",
+    "Brute_Force_XSS",
+    "DDoS_HOIC",
+    "DDoS_LOIC_HTTP",
+    "DoS_Golden_Eye",
+    "DoS_HULK",
+    "DoS_SlowHTTP",
+    "DoS_Slowloris",
+    "Infiltration",
+    "SQL_Injection"
+  ],
+  "class_counts": {
+    "Bot": 2751,
+    "Brute_Force_FTP": 30,
+    "Brute_Force_SSH": 2043,
+    "Brute_Force_Web": 6,
+    "Brute_Force_XSS": 3,
+    "DDoS_HOIC": 14179,
+    "DDoS_LOIC_HTTP": 3138,
+    "DoS_Golden_Eye": 291,
+    "DoS_HULK": 19721,
+    "DoS_SlowHTTP": 19,
+    "DoS_Slowloris": 81,
+    "Infiltration": 1,
+    "SQL_Injection": 1
+  },
+  "weight_rule": "min(sqrt(max class count / class count),10), mean normalized; applied separately per objective",
+  "fit_seconds": 7.726328199999443,
+  "model_sha256": "4ddffb34e7bbc95cfd4fa5a90887abb6c3c53607886509926598d91d06385d96",
+  "no_early_stopping": true,
+  "no_final_test_during_fit": true
+}

@@ -1,0 +1,60 @@
+{
+  "n": 68645,
+  "correct": 41,
+  "errors": 68604,
+  "accuracy": 0.0005972758394639085,
+  "macro_f1_observed_classes": 0.12144328885400314,
+  "macro_f1_observed_or_predicted_classes": 0.06072164442700157,
+  "weighted_f1": 0.00010183384973974238,
+  "balanced_accuracy_observed_classes": 0.1719387755102041,
+  "actual_class_counts": {
+    "Brute_Force_SSH": 10,
+    "DoS_SYN_Flood": 3000,
+    "DoS_Slowloris": 98,
+    "PortScan": 65537
+  },
+  "predicted_class_counts": {
+    "Brute_Force_SSH": 3,
+    "DDoS_HOIC": 65554,
+    "DoS_Golden_Eye": 4,
+    "DoS_HULK": 25,
+    "DoS_SlowHTTP": 21,
+    "DoS_Slowloris": 3038
+  },
+  "matrix_labels": [
+    "Bot",
+    "Brute_Force_FTP",
+    "Brute_Force_SSH",
+    "Brute_Force_Web",
+    "Brute_Force_XSS",
+    "DDoS_HOIC",
+    "DDoS_LOIC_HTTP",
+    "DoS_Golden_Eye",
+    "DoS_HULK",
+    "DoS_SYN_Flood",
+    "DoS_SlowHTTP",
+    "DoS_Slowloris",
+    "Infiltration",
+    "PortScan",
+    "SQL_Injection"
+  ],
+  "trained_or_declared_labels": [
+    "Bot",
+    "Brute_Force_FTP",
+    "Brute_Force_SSH",
+    "Brute_Force_Web",
+    "Brute_Force_XSS",
+    "DDoS_HOIC",
+    "DDoS_LOIC_HTTP",
+    "DoS_Golden_Eye",
+    "DoS_HULK",
+    "DoS_SlowHTTP",
+    "DoS_Slowloris",
+    "Infiltration",
+    "SQL_Injection"
+  ],
+  "unsupported_actual_classes": [
+    "DoS_SYN_Flood",
+    "PortScan"
+  ]
+}
