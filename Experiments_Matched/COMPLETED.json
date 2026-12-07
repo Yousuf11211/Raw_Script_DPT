@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "experiments_completed": [
+    "E",
+    "F"
+  ],
+  "models_trained": 3,
+  "original_experiments_modified": false,
+  "original_source_csvs_modified": false
+}

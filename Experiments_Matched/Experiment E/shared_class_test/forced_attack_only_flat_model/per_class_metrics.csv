@@ -1,0 +1,14 @@
+class,precision,recall,f1,support,correct,predicted_count
+Bot,0.0,0.0,0.0,0,0,0
+Brute_Force_FTP,0.0,0.0,0.0,0,0,0
+Brute_Force_SSH,0.4090909090909091,0.9,0.5625,10,9,22
+Brute_Force_Web,0.0,0.0,0.0,0,0,0
+Brute_Force_XSS,0.0,0.0,0.0,0,0,0
+DDoS_HOIC,0.0,0.0,0.0,0,0,0
+DDoS_LOIC_HTTP,0.0,0.0,0.0,0,0,0
+DoS_Golden_Eye,0.0,0.0,0.0,0,0,0
+DoS_HULK,0.0,0.0,0.0,0,0,1
+DoS_SlowHTTP,0.0,0.0,0.0,0,0,0
+DoS_Slowloris,1.0,0.8673469387755102,0.9289617486338798,98,85,85
+Infiltration,0.0,0.0,0.0,0,0,0
+SQL_Injection,0.0,0.0,0.0,0,0,0

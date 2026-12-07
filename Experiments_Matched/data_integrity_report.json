@@ -1,0 +1,75 @@
+{
+  "original_historical_rows": 400000,
+  "matched_training_rows": 400000,
+  "historical_rows_retained": 395379,
+  "historical_rows_removed": 4621,
+  "laboratory_rows_added": 4621,
+  "laboratory_replacement_classes": {
+    "Benign": 4391,
+    "Brute_Force_SSH": 199,
+    "DoS_Slowloris": 31
+  },
+  "original_class_distribution": {
+    "Benign": 357736,
+    "Bot": 2751,
+    "Brute_Force_FTP": 30,
+    "Brute_Force_SSH": 2043,
+    "Brute_Force_Web": 6,
+    "Brute_Force_XSS": 3,
+    "DDoS_HOIC": 14179,
+    "DDoS_LOIC_HTTP": 3138,
+    "DoS_Golden_Eye": 291,
+    "DoS_HULK": 19721,
+    "DoS_SlowHTTP": 19,
+    "DoS_Slowloris": 81,
+    "Infiltration": 1,
+    "SQL_Injection": 1
+  },
+  "matched_class_distribution": {
+    "Benign": 357736,
+    "Bot": 2751,
+    "Brute_Force_FTP": 30,
+    "Brute_Force_SSH": 2043,
+    "Brute_Force_Web": 6,
+    "Brute_Force_XSS": 3,
+    "DDoS_HOIC": 14179,
+    "DDoS_LOIC_HTTP": 3138,
+    "DoS_Golden_Eye": 291,
+    "DoS_HULK": 19721,
+    "DoS_SlowHTTP": 19,
+    "DoS_Slowloris": 81,
+    "Infiltration": 1,
+    "SQL_Injection": 1
+  },
+  "same_total_training_size": true,
+  "same_class_distribution": true,
+  "same_class_vocabulary": true,
+  "feature_count": 120,
+  "training_duplicate_fingerprints": 0,
+  "training_rows_matching_test": 0,
+  "final_test_rows": 68765,
+  "final_test_classes": {
+    "Benign": 120,
+    "Brute_Force_SSH": 10,
+    "DoS_SYN_Flood": 3000,
+    "DoS_Slowloris": 98,
+    "PortScan": 65537
+  },
+  "final_test_duplicate_excess_rows": 347,
+  "conflicting_test_fingerprints": 0,
+  "shared_test_classes": [
+    "Benign",
+    "Brute_Force_SSH",
+    "DoS_Slowloris"
+  ],
+  "shared_test_rows": 228,
+  "lab_only_classes_excluded": [
+    "DoS_SYN_Flood",
+    "PortScan"
+  ],
+  "follow_up_experiment": true,
+  "test_previously_examined": true,
+  "final_test_used_for_training": false,
+  "evaluation_note": "The previously examined final test dataset is reused for a follow-up comparison. This is not a newly collected confirmation test.",
+  "provenance_note": "Source file checksums and numerical feature fingerprints were verified against the original experiment manifests."
+}

@@ -1,0 +1,22 @@
+subset,comparison,description,accuracy_difference_pp,macro_f1_difference_pp,macro_f1_union_difference_pp,balanced_accuracy_difference_pp,error_count_difference
+full_test,C minus A,Unmatched laboratory addition: single-stage,99.71497127899369,81.60074062348093,81.60074062348093,63.3466336043855,-68569
+full_test,D minus B,Unmatched laboratory addition: two-stage,99.67425289027848,69.86537766290394,69.86537766290394,59.336734693877546,-68541
+full_test,E minus A,Matched laboratory replacement: single-stage,0.020359194357598982,27.06194579675747,27.06194579675747,19.469387755102037,-14
+full_test,F minus B,Matched laboratory replacement: two-stage,-0.01454228168399159,31.55941794687974,26.287901396903184,18.16326530612245,10
+full_test,B minus A,Architecture: historical training,-0.0014542281683999894,-3.6363646479389398,-3.6363646479389398,-1.9999999999999991,1
+full_test,D minus C,Architecture: combined training,-0.04217261688360674,-15.37172760851593,-15.37172760851593,-6.00989891050795,29
+full_test,F minus E,Architecture: matched combined training,-0.03635570420999056,0.8611075021833337,-4.410409047793223,-3.306122448979587,25
+shared_class_test,C minus A,Unmatched laboratory addition: single-stage,14.473684210526317,46.401758877826765,46.401758877826765,38.91156462585034,-33
+shared_class_test,D minus B,Unmatched laboratory addition: two-stage,1.7543859649122862,26.9042764853863,14.431080927258108,32.22789115646259,-4
+shared_class_test,E minus A,Matched laboratory replacement: single-stage,6.140350877192979,40.88578613044917,40.88578613044917,32.44897959183673,-14
+shared_class_test,F minus B,Matched laboratory replacement: two-stage,-4.3859649122806985,46.47522177286706,29.109289892868684,30.27210884353742,10
+shared_class_test,B minus A,Architecture: historical training,-0.43859649122807154,-6.1268553567072805,-6.1268553567072805,-3.3333333333333384,1
+shared_class_test,D minus C,Architecture: combined training,-13.157894736842103,-25.624337749147745,-38.09753330727594,-10.017006802721085,30
+shared_class_test,F minus E,Architecture: matched combined training,-10.96491228070175,-0.5374197142893888,-17.903351594287763,-5.5102040816326525,25
+unique_feature_test,C minus A,Unmatched laboratory addition: single-stage,99.8918413283054,92.11036096620329,92.11036096620329,73.12789995708044,-68344
+unique_feature_test,D minus B,Unmatched laboratory addition: two-stage,99.88891812096232,92.00953777321615,92.00953777321615,74.37179487179489,-68342
+unique_feature_test,E minus A,Matched laboratory replacement: single-stage,0.05992575053349125,29.457423103596465,29.457423103596465,26.7948717948718,-41
+unique_feature_test,F minus B,Matched laboratory replacement: two-stage,0.06284895787658967,35.99710671018859,29.991261320739522,31.7948717948718,-43
+unique_feature_test,B minus A,Architecture: historical training,-0.0014616036715499954,-4.44444499883285,-4.44444499883285,-2.4999999999999996,1
+unique_feature_test,D minus C,Architecture: combined training,-0.004384811014634948,-4.545268191819984,-4.545268191819984,-1.2561050852855637,3
+unique_feature_test,F minus E,Architecture: matched combined training,0.0014616036715484233,2.0952386077592813,-3.9106067816897907,2.500000000000002,-1

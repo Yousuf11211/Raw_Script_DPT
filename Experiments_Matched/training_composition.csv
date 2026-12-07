@@ -1,0 +1,15 @@
+class,original_historical,historical_removed,historical_retained,laboratory_added,matched_total
+Benign,357736,4391,353345,4391,357736
+Bot,2751,0,2751,0,2751
+Brute_Force_FTP,30,0,30,0,30
+Brute_Force_SSH,2043,199,1844,199,2043
+Brute_Force_Web,6,0,6,0,6
+Brute_Force_XSS,3,0,3,0,3
+DDoS_HOIC,14179,0,14179,0,14179
+DDoS_LOIC_HTTP,3138,0,3138,0,3138
+DoS_Golden_Eye,291,0,291,0,291
+DoS_HULK,19721,0,19721,0,19721
+DoS_SlowHTTP,19,0,19,0,19
+DoS_Slowloris,81,31,50,31,81
+Infiltration,1,0,1,0,1
+SQL_Injection,1,0,1,0,1

@@ -1,0 +1,17 @@
+class,precision,recall,f1,support,correct,predicted_count
+Benign,0.0008776292309042507,0.9230769230769231,0.0017535912086627406,65,60,68366
+Bot,0.0,0.0,0.0,0,0,0
+Brute_Force_FTP,0.0,0.0,0.0,0,0,0
+Brute_Force_SSH,1.0,0.875,0.9333333333333333,8,7,7
+Brute_Force_Web,0.0,0.0,0.0,0,0,0
+Brute_Force_XSS,0.0,0.0,0.0,0,0,0
+DDoS_HOIC,0.0,0.0,0.0,0,0,0
+DDoS_LOIC_HTTP,0.0,0.0,0.0,0,0,0
+DoS_Golden_Eye,0.0,0.0,0.0,0,0,0
+DoS_HULK,0.0,0.0,0.0,0,0,0
+DoS_SYN_Flood,0.0,0.0,0.0,2748,0,0
+DoS_SlowHTTP,0.0,0.0,0.0,0,0,0
+DoS_Slowloris,0.8888888888888888,0.6666666666666666,0.7619047619047619,60,40,45
+Infiltration,0.0,0.0,0.0,0,0,0
+PortScan,0.0,0.0,0.0,65537,0,0
+SQL_Injection,0.0,0.0,0.0,0,0,0

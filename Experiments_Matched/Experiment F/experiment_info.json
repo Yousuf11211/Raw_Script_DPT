@@ -1,0 +1,19 @@
+{
+  "experiment": "F",
+  "architecture": "two-stage",
+  "training_data": "matched historical + laboratory",
+  "protocol": "matched_replacement",
+  "shared_test_classes": [
+    "Benign",
+    "Brute_Force_SSH",
+    "DoS_Slowloris"
+  ],
+  "fit_seconds": 12.50432120000005,
+  "single_stage_binary_rule": "derived from final argmax (Benign vs non-Benign)",
+  "two_stage_threshold": 0.5,
+  "test_records_retained_with_duplicates": true,
+  "unique_test_sensitivity": "first record per feature fingerprint; not primary test",
+  "test_unseen_classes": "counted as wrong when final category cannot be predicted",
+  "macro_f1": "equal average over actual supported-in-test classes; union alternate also saved",
+  "confidence_is_not_calibrated": true
+}

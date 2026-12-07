@@ -1,0 +1,99 @@
+{
+  "configuration": {
+    "root": "C:\\Projects\\Raw_Script_DPT",
+    "historical": "IDS2018",
+    "lab": "Created_Data",
+    "test": "Final_Test_Data",
+    "features": null,
+    "output": "C:\\Projects\\Raw_Script_DPT\\Experiments_Matched",
+    "protocol": "matched_replacement",
+    "historical_cap": 400000,
+    "lab_cap": 200000,
+    "seed": 42,
+    "threads": 4,
+    "chunk_size": 50000,
+    "single_rounds": 200,
+    "binary_rounds": 150,
+    "multi_rounds": 200,
+    "label_column": null,
+    "label_overrides": null,
+    "recursive_training": false,
+    "allow_test_overlap": false
+  },
+  "previous_experiment_configuration": {
+    "configuration": {
+      "root": "C:\\Projects\\Raw_Script_DPT",
+      "historical": "IDS2018",
+      "lab": "Created_Data",
+      "test": "Final_Test_Data",
+      "features": null,
+      "output": null,
+      "protocol": "full",
+      "historical_cap": 400000,
+      "lab_cap": 200000,
+      "seed": 42,
+      "threads": 4,
+      "chunk_size": 50000,
+      "single_rounds": 200,
+      "binary_rounds": 150,
+      "multi_rounds": 200,
+      "label_column": null,
+      "label_overrides": null,
+      "recursive_training": false,
+      "allow_test_overlap": false
+    },
+    "source_directories": [
+      "C:\\Projects\\Raw_Script_DPT\\IDS2018",
+      "C:\\Projects\\Raw_Script_DPT\\Created_Data",
+      "C:\\Projects\\Raw_Script_DPT\\Final_Test_Data"
+    ],
+    "feature_json": "C:\\Projects\\Raw_Script_DPT\\features_used.json",
+    "feature_json_sha256": "54e933ca5468af73f88ff1aeb1330fc4705963c7ee080b3a4b290c45fd6efcbe",
+    "versions": {
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "xgboost": "2.1.4",
+      "numpy": "2.5.3",
+      "pandas": "2.3.3",
+      "sklearn": "1.9.1",
+      "matplotlib": "3.11.2"
+    },
+    "protocol_notes": "Historical sample identical for A/B/C/D; lab sample identical for C/D. Combined training uses more rows, not a fixed-total budget. Full protocol may add new classes; matched protocol holds output vocabulary fixed but still adds rows. All rounds fixed; no tuning or early stopping on test. This is a new reproducible comparison, not an exact replication of previous deployed model."
+  },
+  "software_versions": {
+    "previous": {
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "xgboost": "2.1.4",
+      "numpy": "2.5.3",
+      "pandas": "2.3.3",
+      "sklearn": "1.9.1",
+      "matplotlib": "3.11.2"
+    },
+    "current": {
+      "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "numpy": "2.5.3",
+      "pandas": "2.3.3",
+      "xgboost": "2.1.4",
+      "sklearn": "1.9.1",
+      "matplotlib": "3.11.2"
+    },
+    "differences": {}
+  },
+  "experiment_protocol": "Matched per-class replacement",
+  "training_size": 400000,
+  "replacement_seed": 42,
+  "replacement_counts": {
+    "Benign": 4391,
+    "Brute_Force_SSH": 199,
+    "DoS_Slowloris": 31
+  },
+  "primary_evaluation": "shared_class_test",
+  "primary_metrics": [
+    "accuracy",
+    "macro_f1_observed_classes",
+    "class_specific_recall",
+    "false_positive_rate"
+  ],
+  "follow_up_test": true,
+  "previous_test_reused": true,
+  "no_test_based_early_stopping": true
+}

@@ -1,0 +1,7 @@
+experiment,training_data,architecture,subset,task,test_rows,training_rows,training_attack_classes,accuracy,macro_f1,macro_f1_union,weighted_f1,balanced_accuracy,errors,fit_seconds,unsupported_actual_classes,exploratory_test_overlap,follow_up_experiment
+A,historical only,single-stage,full_test,end_to_end,68765,400000,13,0.0017596160837635,0.0370604600091854,0.0370604600091854,3.252055559530636e-05,0.22,68644,67.85341810000045,DoS_SYN_Flood; PortScan,False,False
+B,historical only,two-stage,full_test,end_to_end,68765,400000,13,0.0017450738020795,0.000696813529796,0.000696813529796,6.079955178908196e-06,0.2,68645,14.604505299998891,DoS_SYN_Flood; PortScan,False,False
+C,historical + laboratory,single-stage,full_test,end_to_end,68765,600000,15,0.9989093288737004,0.8530678662439947,0.8530678662439947,0.9988840287736626,0.853466336043855,75,115.41396199999964,,False,False
+D,historical + laboratory,two-stage,full_test,end_to_end,68765,600000,15,0.9984876027048644,0.6993505901588354,0.6993505901588354,0.9986648994629708,0.7933673469387755,104,49.32445469999948,,False,False
+E,matched historical + laboratory,single-stage,full_test,end_to_end,68765,400000,13,0.0019632080273394898,0.3076799179767601,0.3076799179767601,0.000980631698625476,0.4146938775510204,68630,62.78459140000086,DoS_SYN_Flood; PortScan,False,True
+F,matched historical + laboratory,two-stage,full_test,end_to_end,68765,400000,13,0.0015996509852395841,0.3162909929985934,0.26357582749882785,0.0009746378624409256,0.3816326530612245,68655,12.50432120000005,DoS_SYN_Flood; PortScan,False,True
