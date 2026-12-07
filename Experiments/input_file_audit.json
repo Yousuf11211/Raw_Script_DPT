@@ -1,0 +1,935 @@
+{
+  "files": [
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_02_03_2018_benign.csv",
+      "sha256": "c925a5bbef45354d3e8e5bcc31107a03c21f576df5f1f8da14708ba6e09687fe",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 4849330,
+      "handshake_generated_rows": 4849330,
+      "marker_rows": 1455870,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 59837,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 4849330
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_02_03_2018_bot.csv",
+      "sha256": "84db6b7f5acad488997591d0eb780edbc74edcbaac4299822616b6f0d3f325ef",
+      "label_column": "label",
+      "filename_class": null,
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 286099,
+      "handshake_generated_rows": 286099,
+      "marker_rows": 143174,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 4234,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Bot": 286099
+      },
+      "label_mapping": {
+        "Bot": "Bot"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_16_02_2018_benign_part1.csv",
+      "sha256": "b3399597eed58e56956ecb2e8e2c0b0b813dba0f58d8580a0952549c2b0c4f81",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 3295650,
+      "handshake_generated_rows": 3295650,
+      "marker_rows": 1256978,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 48664,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 3295650
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_16_02_2018_benign_part2.csv",
+      "sha256": "2a66fa8a31e87dfb51987f08baa9c6f4dee91e07a5a0c0f42e2ce66e626b31bb",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 544081,
+      "handshake_generated_rows": 544081,
+      "marker_rows": 171380,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 3650,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 544081
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_16_02_2018_benign_part3.csv",
+      "sha256": "eb9bee792bc630e083cbdac82dbbf01db29b5eab96e5d8209a9885008ba3328b",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 2421,
+      "handshake_generated_rows": 2421,
+      "marker_rows": 2306,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 69,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 2421
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_16_02_2018_dos_hulk_part1.csv",
+      "sha256": "ac77ce3aa74f8aef2f523ff0b2498b3bb4d601bb02b85a8857dbc02ac43a97aa",
+      "label_column": "label",
+      "filename_class": "DoS_HULK",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 699195,
+      "handshake_generated_rows": 699195,
+      "marker_rows": 3235,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 2734597,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_HULK": 699195
+      },
+      "label_mapping": {
+        "DoS_HULK": "DoS_HULK"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_16_02_2018_dos_hulk_part2.csv",
+      "sha256": "afb1dd0054ac973e64ec42c3bd61e3c137351c8dadb6292bcf542a0581170514",
+      "label_column": "label",
+      "filename_class": "DoS_HULK",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 1125255,
+      "handshake_generated_rows": 1125255,
+      "marker_rows": 18055,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 4451662,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_HULK": 1125255
+      },
+      "label_mapping": {
+        "DoS_HULK": "DoS_HULK"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_16_02_2018_dos_slowhttp_part1.csv",
+      "sha256": "f8288e27e7ab425d6325249ccc61876e73d6c7a53dbc39bd21c8159a1b2141e0",
+      "label_column": "label",
+      "filename_class": "DoS_SlowHTTP",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 99989,
+      "handshake_generated_rows": 99989,
+      "marker_rows": 99989,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_SlowHTTP": 99989
+      },
+      "label_mapping": {
+        "DoS_SlowHTTP": "DoS_SlowHTTP"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_16_02_2018_dos_slowhttp_part2.csv",
+      "sha256": "785cf8310017419ac6bf2c89f0d5af47266da45df391e5598aaf13a5b5bc7c71",
+      "label_column": "label",
+      "filename_class": "DoS_SlowHTTP",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 5561,
+      "handshake_generated_rows": 5561,
+      "marker_rows": 5561,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_SlowHTTP": 5561
+      },
+      "label_mapping": {
+        "DoS_SlowHTTP": "DoS_SlowHTTP"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_23_02_2018_benign.csv",
+      "sha256": "9a6a5d4f0d22ec4583bff2eaf65b128af40dd803bfa9ecad43c157d71c2e60db",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 4463605,
+      "handshake_generated_rows": 4463605,
+      "marker_rows": 1612648,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 58183,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 4463605
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_23_02_2018_BF_web.csv",
+      "sha256": "0da03530a6770e791c4f441a0d607f651431c658c48d3755113076fe58459cac",
+      "label_column": "label",
+      "filename_class": null,
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 246,
+      "handshake_generated_rows": 246,
+      "marker_rows": 123,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_Web": 246
+      },
+      "label_mapping": {
+        "Brute_Force_Web": "Brute_Force_Web"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_23_02_2018_BF_XSS.csv",
+      "sha256": "8b23188841ca59ff7527c22b0f91194d41757473c93c5a193552ee5ed03d27f9",
+      "label_column": "label",
+      "filename_class": null,
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 148,
+      "handshake_generated_rows": 148,
+      "marker_rows": 74,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_XSS": 148
+      },
+      "label_mapping": {
+        "Brute_Force_XSS": "Brute_Force_XSS"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/friday_23_02_2018_SQL_Injection.csv",
+      "sha256": "affa12590a67bac4ca11755e733300874906d9ceb5344af22637b528ec30bac6",
+      "label_column": "label",
+      "filename_class": "SQL_Injection",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 66,
+      "handshake_generated_rows": 66,
+      "marker_rows": 33,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 1,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "SQL_Injection": 66
+      },
+      "label_mapping": {
+        "SQL_Injection": "SQL_Injection"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_01_03_2018_benign.csv",
+      "sha256": "d1e241bc67cfac9c5f2d9830668734bcbe066d12adc211d053b35e6135e3930b",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 3677709,
+      "handshake_generated_rows": 3677709,
+      "marker_rows": 1466733,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 45817,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 3677709
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_01_03_2018_infiltration.csv",
+      "sha256": "27eacc1005b30753b0f6c45d47fc37437d5aa57973405dae56f06f0e81b807d2",
+      "label_column": "label",
+      "filename_class": "Infiltration",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 5,
+      "handshake_generated_rows": 5,
+      "marker_rows": 2,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Infiltration": 5
+      },
+      "label_mapping": {
+        "Infiltration": "Infiltration"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_15_02_2018_benign.csv",
+      "sha256": "b82b55d94c9cce53809fe554e51c5ba9ee524f1448673ca8cfcc42d0c4c8ad2a",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 3653742,
+      "handshake_generated_rows": 3653742,
+      "marker_rows": 1522930,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 53227,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 3653742
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_15_02_2018_DoS_Golden_Eye.csv",
+      "sha256": "c6ce71941396e3b6cdb5907bdc748b6b4fa42a7fd388ce4e01d194735340a325",
+      "label_column": "label",
+      "filename_class": "DoS_Golden_Eye",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 29485,
+      "handshake_generated_rows": 29485,
+      "marker_rows": 2625,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_Golden_Eye": 29485
+      },
+      "label_mapping": {
+        "DoS_Golden_Eye": "DoS_Golden_Eye"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_15_02_2018_DoS_Slowloris.csv",
+      "sha256": "ab29bf833f92e2f85950352e5d743ed092c9d3630b4f379d6b17bbfb0fcd191f",
+      "label_column": "label",
+      "filename_class": "DoS_Slowloris",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 8269,
+      "handshake_generated_rows": 8269,
+      "marker_rows": 3254,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 111,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_Slowloris": 8269
+      },
+      "label_mapping": {
+        "DoS_Slowloris": "DoS_Slowloris"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_22_02_2018_benign.csv",
+      "sha256": "a7ebabbf5d1d049bfc0cce324c65f940a323f99366a23927d07e25046774844d",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 4644032,
+      "handshake_generated_rows": 4644032,
+      "marker_rows": 1675197,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 56301,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 4644032
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_22_02_2018_BF_web.csv",
+      "sha256": "df79ce32fa12a0d26f71d915e4c3a85ccd006c710a5a3a9c1dafaef68f940aa2",
+      "label_column": "label",
+      "filename_class": null,
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 290,
+      "handshake_generated_rows": 290,
+      "marker_rows": 145,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_Web": 290
+      },
+      "label_mapping": {
+        "Brute_Force_Web": "Brute_Force_Web"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_22_02_2018_BF_XSS.csv",
+      "sha256": "d9e6575f0419abcc8d10289fb0ddeec9a7ced85a44d221646d28a7dc72dd2343",
+      "label_column": "label",
+      "filename_class": null,
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 84,
+      "handshake_generated_rows": 84,
+      "marker_rows": 41,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 1,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_XSS": 84
+      },
+      "label_mapping": {
+        "Brute_Force_XSS": "Brute_Force_XSS"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/thursday_22_02_2018_SQL_Injection.csv",
+      "sha256": "849383d1fdfe931d98d5f4edca65ae53a6a3d54317a977a48b455b6f0ebcf5ee",
+      "label_column": "label",
+      "filename_class": "SQL_Injection",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 40,
+      "handshake_generated_rows": 40,
+      "marker_rows": 20,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "SQL_Injection": 40
+      },
+      "label_mapping": {
+        "SQL_Injection": "SQL_Injection"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/tuesday_20_02_2018_benign.csv",
+      "sha256": "cfaa499d34e7eb29c64fff10edd76195f44ed17b3b6dd7ace145113442b4094e",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 4367481,
+      "handshake_generated_rows": 4367481,
+      "marker_rows": 1634720,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 63115,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 4367481
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/tuesday_20_02_2018_loic_http.csv",
+      "sha256": "37093f4906245cdfd1847ced10c2e374aeeeb95a4848a6bd570c49195435b7d2",
+      "label_column": "label",
+      "filename_class": "DDoS_LOIC_HTTP",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 289527,
+      "handshake_generated_rows": 289527,
+      "marker_rows": 199,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DDoS_LOIC_HTTP": 289527
+      },
+      "label_mapping": {
+        "DDoS_LOIC_HTTP": "DDoS_LOIC_HTTP"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_14_02_2018_benign.csv",
+      "sha256": "9db3f64d3818b2f740325ca2da5dacea2daa5a0fa941d5bc4af5a581857e1e9d",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 3845549,
+      "handshake_generated_rows": 3845549,
+      "marker_rows": 1560011,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 55736,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 3845549
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_14_02_2018_BF_FTP.csv",
+      "sha256": "8e3337c9e1fdabab8253880f13db33a64084aa931a60a87d7f9a4a80ba715715",
+      "label_column": "label",
+      "filename_class": null,
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 193360,
+      "handshake_generated_rows": 193360,
+      "marker_rows": 193360,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_FTP": 193360
+      },
+      "label_mapping": {
+        "Brute_Force_FTP": "Brute_Force_FTP"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_14_02_2018_BF_SSH.csv",
+      "sha256": "ea1bfb181fa4994d42a7f10a5212d6810ab7d50849d5408bf16eb74abb9e14af",
+      "label_column": "label",
+      "filename_class": null,
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 188444,
+      "handshake_generated_rows": 188444,
+      "marker_rows": 94237,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 80265,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_SSH": 188444
+      },
+      "label_mapping": {
+        "Brute_Force_SSH": "Brute_Force_SSH"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_21_02_2018_benign_part1.csv",
+      "sha256": "ed865524a4c3976b4a8e6b26220831f783fafb9b8e37a26870f9d5f9eb077bd6",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 3010008,
+      "handshake_generated_rows": 3010008,
+      "marker_rows": 1158006,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 42026,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 3010008
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_21_02_2018_benign_part2.csv",
+      "sha256": "474fa432b2bbad1d481587222640a4155330eda531702643aafbcd17c915500b",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 959722,
+      "handshake_generated_rows": 959722,
+      "marker_rows": 328636,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 11820,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 959722
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_21_02_2018_benign_part3.csv",
+      "sha256": "486ac18eea5bd3320829f1186ed606e72dcdcf4a8d68138f808d5e2b7cf5a242",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 370968,
+      "handshake_generated_rows": 370968,
+      "marker_rows": 114001,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 2744,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 370968
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_21_02_2018_benign_part4.csv",
+      "sha256": "61ebd72dd37f9e2eaec019c8e1b3e19471e5ea629372803fb36be520365e8cf6",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 2597,
+      "handshake_generated_rows": 2597,
+      "marker_rows": 2253,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 71,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 2597
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_21_02_2018_hoic_part1.csv",
+      "sha256": "1d9dee1642a279cac195616d343ee9395e61de616e1867e20ed3d25fae1bd5d5",
+      "label_column": "label",
+      "filename_class": "DDoS_HOIC",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 799832,
+      "handshake_generated_rows": 799832,
+      "marker_rows": 339974,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DDoS_HOIC": 799832
+      },
+      "label_mapping": {
+        "DDoS_HOIC": "DDoS_HOIC"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_21_02_2018_hoic_part2.csv",
+      "sha256": "d8b10bfcbb6e985803431002c3b48807905c2d0f4b0649076e93d10cd9d2ba2c",
+      "label_column": "label",
+      "filename_class": "DDoS_HOIC",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 1364754,
+      "handshake_generated_rows": 1364754,
+      "marker_rows": 742319,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DDoS_HOIC": 1364754
+      },
+      "label_mapping": {
+        "DDoS_HOIC": "DDoS_HOIC"
+      }
+    },
+    {
+      "source": "historical",
+      "file": "IDS2018/wednesday_28_02_2018_benign.csv",
+      "sha256": "4ed199b96018acd6da2064c5b876a90efbed2dc71a2198186ea9dc37b3acd4a4",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 5405238,
+      "handshake_generated_rows": 5405238,
+      "marker_rows": 2020743,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 63836,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 5405238
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "lab",
+      "file": "Created_Data/attack_hydra_ssh_with_handshake.csv",
+      "sha256": "7cb9f7c55ee5ecbe10ff14f4e88255d0eebd2c6917d0acd652bd13d55982de6b",
+      "label_column": "label",
+      "filename_class": "Brute_Force_SSH",
+      "override": null,
+      "handshake_column_present": true,
+      "raw_rows": 393,
+      "handshake_generated_rows": 0,
+      "marker_rows": 0,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 4,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_SSH": 393
+      },
+      "label_mapping": {
+        "Brute_Force_SSH": "Brute_Force_SSH"
+      }
+    },
+    {
+      "source": "lab",
+      "file": "Created_Data/benign_2hour_baseline_with_handshake.csv",
+      "sha256": "d31938abf27406b3a28018a68a0128fcbdbd3856c43f4c8d46351389a9a007d7",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": true,
+      "raw_rows": 5813,
+      "handshake_generated_rows": 0,
+      "marker_rows": 0,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 1087,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 5813
+      },
+      "label_mapping": {
+        "benign": "Benign"
+      }
+    },
+    {
+      "source": "lab",
+      "file": "Created_Data/DoS_Slowloris_2026_with_handshake.csv",
+      "sha256": "3b1fc0733d489273343341ad2ca6f23a75f67bea355bd2ef03faa7d0230af282",
+      "label_column": "label",
+      "filename_class": "DoS_Slowloris",
+      "override": null,
+      "handshake_column_present": true,
+      "raw_rows": 80,
+      "handshake_generated_rows": 0,
+      "marker_rows": 0,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_Slowloris": 80
+      },
+      "label_mapping": {
+        "DoS_Slowloris": "DoS_Slowloris"
+      }
+    },
+    {
+      "source": "lab",
+      "file": "Created_Data/DoS_SYN_Flood_with_handshake.csv",
+      "sha256": "1234c578279caeef236f37bbff87e9ddce5d8867a93d2848af9302db87e033fd",
+      "label_column": "label",
+      "filename_class": "DoS_SYN_Flood",
+      "override": null,
+      "handshake_column_present": true,
+      "raw_rows": 195763,
+      "handshake_generated_rows": 0,
+      "marker_rows": 0,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 305337,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_SYN_Flood": 195763
+      },
+      "label_mapping": {
+        "dos_ddos": "DoS_SYN_Flood"
+      }
+    },
+    {
+      "source": "lab",
+      "file": "Created_Data/PortScan_with_handshake.csv",
+      "sha256": "d7a172f63caea84b8b617ce7f50193e464747173b55af96c363383b61fb2431b",
+      "label_column": "label",
+      "filename_class": "PortScan",
+      "override": null,
+      "handshake_column_present": true,
+      "raw_rows": 66581,
+      "handshake_generated_rows": 0,
+      "marker_rows": 0,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "PortScan": 66581
+      },
+      "label_mapping": {
+        "PortScan": "PortScan"
+      }
+    },
+    {
+      "source": "test",
+      "file": "Final_Test_Data/Final_benign.csv",
+      "sha256": "7e10def90df132acd67b96aa12b5d0c4aea52eaa2763b0651417eff84c0a28d1",
+      "label_column": "label",
+      "filename_class": "Benign",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 120,
+      "handshake_generated_rows": 120,
+      "marker_rows": 60,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Benign": 120
+      },
+      "label_mapping": {
+        "Benign": "Benign"
+      }
+    },
+    {
+      "source": "test",
+      "file": "Final_Test_Data/Final_portscan.csv",
+      "sha256": "d44507f9ae1908220566f83637b7d5fa6b7bddcd92a7b02fac32e338cf54e595",
+      "label_column": "label",
+      "filename_class": "PortScan",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 65537,
+      "handshake_generated_rows": 65537,
+      "marker_rows": 65537,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "PortScan": 65537
+      },
+      "label_mapping": {
+        "PortScan": "PortScan"
+      }
+    },
+    {
+      "source": "test",
+      "file": "Final_Test_Data/Final_slowloris.csv",
+      "sha256": "e61e8ca46e40c561a65496f94b9d0e53edf04393f88a8e812da39adad502765c",
+      "label_column": "label",
+      "filename_class": "DoS_Slowloris",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 98,
+      "handshake_generated_rows": 98,
+      "marker_rows": 58,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_Slowloris": 98
+      },
+      "label_mapping": {
+        "DoS_Slowloris": "DoS_Slowloris"
+      }
+    },
+    {
+      "source": "test",
+      "file": "Final_Test_Data/Final_ssh_bruteforce.csv",
+      "sha256": "3f813885f3a00d8de02b49200c263f8abd940d6baf84d8942dfa94414ee6f39d",
+      "label_column": "label",
+      "filename_class": "Brute_Force_SSH",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 10,
+      "handshake_generated_rows": 10,
+      "marker_rows": 5,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 0,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "Brute_Force_SSH": 10
+      },
+      "label_mapping": {
+        "Brute_Force_SSH": "Brute_Force_SSH"
+      }
+    },
+    {
+      "source": "test",
+      "file": "Final_Test_Data/Final_syn_flood.csv",
+      "sha256": "00b2380069a384f8f63418ece1a3ac8f9d0d16457c6fd896bd63592f4fcfd7fd",
+      "label_column": "label",
+      "filename_class": "DoS_SYN_Flood",
+      "override": null,
+      "handshake_column_present": false,
+      "raw_rows": 3000,
+      "handshake_generated_rows": 3000,
+      "marker_rows": 3000,
+      "missing_delta_without_existing_flag": 0,
+      "inf_replaced": 6000,
+      "non_numeric_to_nan": {},
+      "labels": {
+        "DoS_SYN_Flood": 3000
+      },
+      "label_mapping": {
+        "DoS_SYN_Flood": "DoS_SYN_Flood"
+      }
+    }
+  ],
+  "skipped_raw_variants": [
+    "C:\\Projects\\Raw_Script_DPT\\Created_Data\\attack_hydra_ssh.csv",
+    "C:\\Projects\\Raw_Script_DPT\\Created_Data\\benign_2hour_baseline.csv",
+    "C:\\Projects\\Raw_Script_DPT\\Created_Data\\DoS_Slowloris_2026.csv",
+    "C:\\Projects\\Raw_Script_DPT\\Created_Data\\DoS_SYN_Flood.csv",
+    "C:\\Projects\\Raw_Script_DPT\\Created_Data\\PortScan.csv"
+  ]
+}

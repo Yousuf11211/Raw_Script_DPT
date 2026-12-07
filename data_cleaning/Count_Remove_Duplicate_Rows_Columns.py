@@ -30,7 +30,7 @@ from utils.path_utils import resolve_input_path, resolve_output_path
 
 # ========= CONFIG =========
 # Legacy defaults (kept for backward compatibility)
-INPUT_FOLDER = "Bening"
+INPUT_FOLDER = "Benigntesta"
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_ROOT = os.path.join(SCRIPT_DIR, "outputs")

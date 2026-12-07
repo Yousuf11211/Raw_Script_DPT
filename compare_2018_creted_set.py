@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 # SETTINGS
 # ============================================================
 
-CIC_FILE = "Beningtest/Benign_part_1.csv"
+CIC_FILE = "Benign_200k.csv"
 CREATED_FILE = "Created_Data/benign_2hour_baseline.csv"
 
 OUTPUT_FOLDER = "benign_feature_comparison"

@@ -1,8 +1,3 @@
-# What changed:
-# - Added GPU detection/device prompt and chunk size prompt with row estimation.
-# - Standardized outputs under ./outputs/Graph_To_Compare_Various_Attack_Number.
-# - Added final summary with output paths.
-#
 # Purpose:
 # - Count label distribution across CSV files in a folder.
 # - Save a summary CSV and bar chart.
@@ -27,7 +22,7 @@ from utils.path_utils import resolve_input_path, resolve_output_path
 
 
 # Parent folder containing all CSVs
-PARENT_FOLDER = "Raw_Data_2017"
+PARENT_FOLDER = "Beningtest"
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_ROOT = os.path.join(SCRIPT_DIR, "outputs")

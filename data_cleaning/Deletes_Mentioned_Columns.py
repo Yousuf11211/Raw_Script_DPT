@@ -19,8 +19,8 @@ from itertools import chain
 # --- Default configuration (can be overridden by CLI) ---
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 OUTPUT_ROOT = os.path.join(SCRIPT_DIR, "outputs")
-DEFAULT_INPUT_FOLDER = "Beningtest"
-DEFAULT_OUTPUT_FOLDER = os.path.join(OUTPUT_ROOT, "Benign_Cleaned")
+DEFAULT_INPUT_FOLDER = "Bening_real"
+DEFAULT_OUTPUT_FOLDER = os.path.join(OUTPUT_ROOT, "Bening_Cleaned")
 DEFAULT_SUMMARY_NAME = "deletion_summary.csv"
 
 # -------------------
