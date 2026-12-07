@@ -1,0 +1,9 @@
+{
+  "verified_original_predictions": [
+    "C",
+    "D"
+  ],
+  "scenarios": 18,
+  "trials": 108,
+  "models_retrained": false
+}
