@@ -1,0 +1,7 @@
+__source,__label,rows
+historical,Benign,5000
+historical,Brute_Force_SSH,2043
+historical,DoS_Slowloris,81
+lab,Benign,4391
+lab,Brute_Force_SSH,199
+lab,DoS_Slowloris,31

@@ -1,0 +1,13 @@
+case_category,eligible_records,eligible_unique_fingerprints,selected_records
+A_to_E_corrected_Brute_Force_SSH,8,6,2
+A_to_E_corrected_DoS_Slowloris,66,40,2
+B_to_F_corrected_Brute_Force_SSH,10,8,2
+B_to_F_corrected_DoS_Slowloris,40,40,2
+C_correct_D_wrong,27,1,1
+D_correct_C_wrong,0,0,0
+D_Slowloris_blocked_by_gatekeeper,27,1,1
+D_Slowloris_correct,58,58,2
+F_Slowloris_blocked_by_gatekeeper,58,20,2
+F_Slowloris_correct,40,40,2
+A_correct_E_benign_false_positive,60,5,2
+B_correct_F_benign_false_positive,60,5,2

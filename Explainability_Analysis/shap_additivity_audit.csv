@@ -1,0 +1,10 @@
+model,rows,model_outputs,input_features,maximum_additivity_error,additivity_verified,shap_method,output_scale
+A_flat,228,14,120,4.4671778596239164e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+B_gate,228,1,120,2.166312697227113e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+B_attack,228,13,120,3.868044586852193e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+C_flat,228,16,120,5.198655344429426e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+D_gate,228,1,120,2.8221667491834523e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+D_attack,228,15,120,5.5502837312815245e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+E_flat,228,14,120,4.745173100673128e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+F_gate,228,1,120,3.332208848405571e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin
+F_attack,228,13,120,3.714872946147807e-06,True,XGBoost exact TreeSHAP pred_contribs,raw_margin

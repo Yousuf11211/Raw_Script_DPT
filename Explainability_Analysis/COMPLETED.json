@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "models_analyzed": 9,
+  "models_retrained": 0,
+  "feature_count": 120,
+  "distribution_statistics": 1080,
+  "development_sample_rows": 11745,
+  "shared_class_test_rows": 228,
+  "full_test_prediction_rows": 68765,
+  "global_shap_records": 3240,
+  "local_explanations": 58,
+  "gatekeeper_summary_rows": 15,
+  "source_files_verified": true,
+  "model_checksums_verified": true,
+  "saved_predictions_reproduced": true,
+  "shap_additivity_verified": true
+}

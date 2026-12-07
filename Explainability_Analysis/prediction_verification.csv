@@ -1,0 +1,10 @@
+model,rows_verified,predictions_match
+A_flat,228,True
+B_gate,228,True
+B_attack,228,True
+C_flat,228,True
+D_gate,228,True
+D_attack,228,True
+E_flat,228,True
+F_gate,228,True
+F_attack,228,True

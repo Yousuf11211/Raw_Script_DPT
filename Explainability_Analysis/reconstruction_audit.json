@@ -1,0 +1,141 @@
+{
+  "development_files": [
+    {
+      "file": "IDS2018/friday_02_03_2018_benign.csv",
+      "sha256": "c925a5bbef45354d3e8e5bcc31107a03c21f576df5f1f8da14708ba6e09687fe",
+      "reconstructed_rows": 643,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/friday_16_02_2018_benign_part1.csv",
+      "sha256": "b3399597eed58e56956ecb2e8e2c0b0b813dba0f58d8580a0952549c2b0c4f81",
+      "reconstructed_rows": 436,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/friday_16_02_2018_benign_part2.csv",
+      "sha256": "2a66fa8a31e87dfb51987f08baa9c6f4dee91e07a5a0c0f42e2ce66e626b31bb",
+      "reconstructed_rows": 59,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/friday_23_02_2018_benign.csv",
+      "sha256": "9a6a5d4f0d22ec4583bff2eaf65b128af40dd803bfa9ecad43c157d71c2e60db",
+      "reconstructed_rows": 588,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/thursday_01_03_2018_benign.csv",
+      "sha256": "d1e241bc67cfac9c5f2d9830668734bcbe066d12adc211d053b35e6135e3930b",
+      "reconstructed_rows": 436,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/thursday_15_02_2018_benign.csv",
+      "sha256": "b82b55d94c9cce53809fe554e51c5ba9ee524f1448673ca8cfcc42d0c4c8ad2a",
+      "reconstructed_rows": 464,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/thursday_22_02_2018_benign.csv",
+      "sha256": "a7ebabbf5d1d049bfc0cce324c65f940a323f99366a23927d07e25046774844d",
+      "reconstructed_rows": 582,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/tuesday_20_02_2018_benign.csv",
+      "sha256": "cfaa499d34e7eb29c64fff10edd76195f44ed17b3b6dd7ace145113442b4094e",
+      "reconstructed_rows": 524,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/wednesday_14_02_2018_benign.csv",
+      "sha256": "9db3f64d3818b2f740325ca2da5dacea2daa5a0fa941d5bc4af5a581857e1e9d",
+      "reconstructed_rows": 495,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/wednesday_21_02_2018_benign_part1.csv",
+      "sha256": "ed865524a4c3976b4a8e6b26220831f783fafb9b8e37a26870f9d5f9eb077bd6",
+      "reconstructed_rows": 343,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/wednesday_21_02_2018_benign_part2.csv",
+      "sha256": "474fa432b2bbad1d481587222640a4155330eda531702643aafbcd17c915500b",
+      "reconstructed_rows": 138,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/wednesday_21_02_2018_benign_part3.csv",
+      "sha256": "486ac18eea5bd3320829f1186ed606e72dcdcf4a8d68138f808d5e2b7cf5a242",
+      "reconstructed_rows": 51,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/wednesday_21_02_2018_benign_part4.csv",
+      "sha256": "61ebd72dd37f9e2eaec019c8e1b3e19471e5ea629372803fb36be520365e8cf6",
+      "reconstructed_rows": 2,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/wednesday_28_02_2018_benign.csv",
+      "sha256": "4ed199b96018acd6da2064c5b876a90efbed2dc71a2198186ea9dc37b3acd4a4",
+      "reconstructed_rows": 239,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "Created_Data/benign_2hour_baseline_with_handshake.csv",
+      "sha256": "d31938abf27406b3a28018a68a0128fcbdbd3856c43f4c8d46351389a9a007d7",
+      "reconstructed_rows": 4391,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/wednesday_14_02_2018_BF_SSH.csv",
+      "sha256": "ea1bfb181fa4994d42a7f10a5212d6810ab7d50849d5408bf16eb74abb9e14af",
+      "reconstructed_rows": 2043,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "Created_Data/attack_hydra_ssh_with_handshake.csv",
+      "sha256": "7cb9f7c55ee5ecbe10ff14f4e88255d0eebd2c6917d0acd652bd13d55982de6b",
+      "reconstructed_rows": 199,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "IDS2018/thursday_15_02_2018_DoS_Slowloris.csv",
+      "sha256": "ab29bf833f92e2f85950352e5d743ed092c9d3630b4f379d6b17bbfb0fcd191f",
+      "reconstructed_rows": 81,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "Created_Data/DoS_Slowloris_2026_with_handshake.csv",
+      "sha256": "3b1fc0733d489273343341ad2ca6f23a75f67bea355bd2ef03faa7d0230af282",
+      "reconstructed_rows": 31,
+      "fingerprints_verified": true
+    }
+  ],
+  "test_files": [
+    {
+      "file": "Final_Test_Data/Final_benign.csv",
+      "sha256": "7e10def90df132acd67b96aa12b5d0c4aea52eaa2763b0651417eff84c0a28d1",
+      "reconstructed_rows": 120,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "Final_Test_Data/Final_slowloris.csv",
+      "sha256": "e61e8ca46e40c561a65496f94b9d0e53edf04393f88a8e812da39adad502765c",
+      "reconstructed_rows": 98,
+      "fingerprints_verified": true
+    },
+    {
+      "file": "Final_Test_Data/Final_ssh_bruteforce.csv",
+      "sha256": "3f813885f3a00d8de02b49200c263f8abd940d6baf84d8942dfa94414ee6f39d",
+      "reconstructed_rows": 10,
+      "fingerprints_verified": true
+    }
+  ],
+  "development_rows": 11745,
+  "explanation_test_rows": 228,
+  "development_test_overlap": 0
+}
