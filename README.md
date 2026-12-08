@@ -1,4 +1,4 @@
-# 🔬 Raw_Script_DPT — Network Flow Classification Research
+#  Raw_Script_DPT — Network Flow Classification Research
 
 > **Training data, model comparisons, and explainable intrusion detection**
 >
@@ -11,7 +11,7 @@
 
 ---
 
-## 📖 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Features](#-features)
@@ -33,7 +33,7 @@
 
 ---
 
-## 🎯 Overview
+##  Overview
 
 Raw_Script_DPT is an offline research workspace for preparing network-flow CSVs, training classifiers, and evaluating their predictions on separate captures. Start with the saved comparisons to explore the findings without installing packages or obtaining the large source datasets. [Full-test comparison](Experiments_Matched/full_test_comparison.csv) · [Shared-class comparison](Experiments_Matched/shared_class_comparison.csv)
 
@@ -41,7 +41,7 @@ The repository contains two related lines of work. Experiments A–F compare tra
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Flow preparation** profiles missing and mixed values, normalizes labels, checks duplicates, and splits or balances labeled data.
 - **Model comparisons** evaluate a flat classifier alongside a cascade that first detects an attack and then predicts its category.
@@ -50,7 +50,7 @@ The repository contains two related lines of work. Experiments A–F compare tra
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```text
 Historical and lab flow CSVs + ordered feature list
@@ -64,7 +64,7 @@ Preparation utilities live in `data_analysis/`, `data_cleaning/`, and `data_proc
 
 ---
 
-## 🧪 Experiments and Models
+##  Experiments and Models
 
 | Runs | Training population | Models and comparison |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ The ordered 120-feature list is shared by both stages of the final detector. The
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 1. **Open the repository.** The saved metrics and figures can be read directly after cloning.
 
@@ -104,7 +104,7 @@ The ordered 120-feature list is shared by both stages of the final detector. The
 
 ---
 
-## 🔧 Essential Commands
+##  Essential Commands
 
 Run from the repository root. This first command prints the options without loading the datasets.
 
@@ -130,7 +130,7 @@ The E/F and SHAP drivers read specific prior outputs and use fixed destination n
 
 ---
 
-## 📊 Usage and Results
+##  Usage and Results
 
 1. **Choose the comparison.** For flat versus two-stage detection with the same training population, compare A with B, C with D, or E with F. For training-source effects at fixed size, compare A with E or B with F.
 2. **Read the same endpoint for both runs.** The full test contains 68,765 flows. The shared-class test contains 228 benign, SSH brute-force, and Slowloris flows. It isolates labels available to every model.
@@ -139,19 +139,19 @@ The E/F and SHAP drivers read specific prior outputs and use fixed destination n
 
 ---
 
-## 🔍 Evaluation Limits
+##  Evaluation Limits
 
 PortScan accounts for 65,537 of the 68,765 full-test flows. A high aggregate accuracy can therefore coexist with low recall on a rarer family. C/D also change training size, class coverage, and source environment together. E/F preserve size and class counts but reuse the previously examined holdout. Read their results as a follow-up experiment. [Test composition](Scalability_Evaluation/environment.json) · [E/F configuration](Experiments_Matched/run_configuration.json)
 
 ---
 
-## 🔗 IDS Integration
+##  IDS Integration
 
 The grouped training workflow saves XGBoost models under the local `outputs/Model_XGBoost/retrained_created_80_20/` directory. The conversion script writes `binary.ubj` and `multiclass.ubj` under `converted_ubj/`. Check its configured source path before use. The IDS worker loads the released pair with the ordered features, matching label maps, and attack policy. File transfer is a separate release step. [Training script](80_20xgboost.py) · [UBJ conversion](Json_to_ubj.py) · [IDS repository](https://github.com/Yousuf11211/IDS)
 
 ---
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Task | Tools |
 | --- | --- |
@@ -161,43 +161,43 @@ The grouped training workflow saves XGBoost models under the local `outputs/Mode
 
 ---
 
-## 📚 Educational Value
+##  Educational Value
 
 Use the C/D pair to trace where the binary gate saves computation and where a missed attack prevents family classification. Use A/E to study whether replacing examples within the same classes changes recall. Both exercises can use the saved tables.
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 For a new experiment, record the input manifest, feature order, training composition, seed, and scoring subset. Write reruns to a fresh output directory and include per-class counts with aggregate metrics so reviewers can compare like-for-like results.
 
 ---
 
-## 📄 License
+##  License
 
 The repository has no top-level license file. Confirm reuse terms with the maintainer and the relevant dataset providers.
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 The saved scores describe specific captures, label sets, and splits. Use a separately collected holdout to assess performance in another network.
 
 ---
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 The experiments use the XGBoost and scikit-learn projects for modeling and SHAP for feature attribution. The saved manifests and reports document the contributions of historical and lab data to each run.
 
 ---
 
-## 📞 Contact and Support
+##  Contact and Support
 
 For questions about reproducing a result, include the experiment letter, subset, and relevant configuration file. [Email the maintainer](mailto:yousuffuddin2003@gmail.com)
 
 ---
 
-## 📎 Additional Resources
+##  Additional Resources
 
 - [A–D data integrity report](Experiments/data_integrity_report.json)
 - [All six experiments](Experiments_Matched/all_six_experiments_comparison.csv)
